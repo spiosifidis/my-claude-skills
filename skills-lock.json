@@ -1,395 +1,417 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
     "access-control-rbac": {
       "source": "secondsky/claude-skills",
       "sourceType": "github",
       "skillPath": "plugins/access-control-rbac/skills/access-control-rbac/SKILL.md",
-      "computedHash": "d46a02b1980fd8a2333d8532d51099ed2450e6d287973a87766ebf3c1674267e"
+      "computedHash": ""
     },
     "athlisis-diet-plans": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "athlisis-diet-plans/SKILL.md",
-      "computedHash": "92eb15e2c4d34c3f0574f0a14415e3936df3a96a3d532a35fcb6b0c97efe084c"
+      "computedHash": ""
     },
     "avoid-ai-writing": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "avoid-ai-writing/SKILL.md",
-      "computedHash": "6b4c16e00bce4b44ea14573ccbae2a6e3fc73fe9d584904ae0b5265bd60ee7fe"
+      "computedHash": ""
     },
     "brainstorming": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "brainstorming/SKILL.md",
-      "computedHash": "26a8eb33d548f0c4ead9e7bc13a90c3853398d30345c651245a61a12b869f130"
+      "computedHash": ""
     },
     "canvas-design": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "canvas-design/SKILL.md",
-      "computedHash": "a2fe47d24b3fd8e52faef731fff099c557e698083cd644b2e5695cc4dd8c7715"
+      "computedHash": ""
     },
     "caveman": {
       "source": "juliusbrussee/caveman",
+      "commit": "4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e",
       "sourceType": "github",
       "skillPath": "skills/caveman/SKILL.md",
-      "computedHash": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
+      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31"
     },
     "caveman-commit": {
       "source": "juliusbrussee/caveman",
+      "commit": "4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e",
       "sourceType": "github",
       "skillPath": "skills/caveman-commit/SKILL.md",
-      "computedHash": "c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193"
+      "computedHash": "2c1472fb59eedd3cfba0b6512dc470a00287343ade421db55c21a6fb52afbe86"
     },
     "caveman-compress": {
       "source": "juliusbrussee/caveman",
+      "commit": "4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e",
       "sourceType": "github",
       "skillPath": "skills/caveman-compress/SKILL.md",
-      "computedHash": "788d6fd86a35007845fd709fbcb788c7eda3c7dc51e63c67e276b0964d77faec"
+      "computedHash": "fe66a5fe14b80da85b027dcefccf5618aa5cf84ec2c21b7b1e454c489618c259"
     },
     "caveman-help": {
       "source": "juliusbrussee/caveman",
+      "commit": "4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e",
       "sourceType": "github",
       "skillPath": "skills/caveman-help/SKILL.md",
-      "computedHash": "0bf9ee3fc8a9258b2d5f6b8bf24ac21f0bf2e4b9b4641dbc426b74f18186f81d"
+      "computedHash": "6a3e3d37fa03b4aa0622a6aec14446a243619c1539ad419e065dc8b1cd70aacd"
     },
     "caveman-review": {
       "source": "juliusbrussee/caveman",
+      "commit": "4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e",
       "sourceType": "github",
       "skillPath": "skills/caveman-review/SKILL.md",
-      "computedHash": "599330563f19b5c59c3efddffcd7e8d9098b74c29817ab422ccd3253b103fcb8"
+      "computedHash": "c55908f8ee0dca0e59690e939dfd4a877bd9361897ae5fced096274a77509154"
     },
     "changelog-generator": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "changelog-generator/SKILL.md",
-      "computedHash": "18c041008f0bf920188122a9b3334b0bb451343d399c52eeb0dd8b496773a951"
+      "computedHash": ""
     },
     "claude-doctor": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "claude-doctor/SKILL.md",
-      "computedHash": "480c6e5ddd2279b960e92f55650aa757a89dc2ed8797179d52cac5f192d00435"
+      "computedHash": ""
     },
     "clean-user-facing-text": {
       "source": "guillaumemeyer/watermarks-remover",
+      "commit": "5a62be6338d2812372b1da440e55c82922f97d53",
       "sourceType": "github",
       "skillPath": "skills/clean-user-facing-text/SKILL.md",
-      "computedHash": "07ce27ad6e3c25b738285e7087c42364c1738f446b7dd7d2feedb174f6a5c1c3"
+      "computedHash": "743469092b97425b7540e407c818bb45c993a34ed0b5fa6e187d81afb2c51426"
     },
     "dispatching-parallel-agents": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "dispatching-parallel-agents/SKILL.md",
-      "computedHash": "23a7b75d2d7a59e9ad8a0c159bfd10a8dc8b2a429d95e4a3a470a244f45147c0"
+      "computedHash": ""
     },
     "email-best-practices": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "email-best-practices/SKILL.md",
-      "computedHash": "c7218333381fa335b8a912bd55b3bb58b5b567a174f9e1d8b41940ff82f1a6b6"
+      "computedHash": ""
     },
     "executing-plans": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "executing-plans/SKILL.md",
-      "computedHash": "82086db9061ff7f23d3ff8d3e8a2d1337b49a75b0b360f959a0397e1ee872eef"
+      "computedHash": ""
     },
     "file-organizer": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "file-organizer/SKILL.md",
-      "computedHash": "c60c09e3e3232176f7129cb424c2d2d4cc3fcadb4e136ee5662745752294d755"
+      "computedHash": ""
     },
     "find-docs": {
       "source": "upstash/context7",
+      "commit": "dd443f807fb8d4d54ed05ffde176b21c159530ae",
       "sourceType": "github",
       "skillPath": "skills/find-docs/SKILL.md",
-      "computedHash": "1688dcf1e2a16ed362a430415236085786a650b342f985d17caadadb6d2487d3"
+      "computedHash": "80e435f2020187d04db0458a72f1c3cc0d5a16ab2d252bd06719a746136b89c1"
     },
     "finishing-a-development-branch": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "finishing-a-development-branch/SKILL.md",
-      "computedHash": "aa2632ed96df59c36348bd8f8ec1ff0fb0c5cc68b60691834687bf4cedc6be3f"
+      "computedHash": ""
     },
     "frontend-design": {
       "source": "anthropics/claude-code",
       "sourceType": "github",
       "skillPath": "plugins/frontend-design/skills/frontend-design/SKILL.md",
-      "computedHash": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+      "computedHash": ""
     },
     "github-workflow": {
       "source": "hairyf/skills",
+      "commit": "ffa1f904012f48f5bdf34ebb692daa09c778d47f",
       "sourceType": "github",
       "skillPath": "skills/github-workflow/SKILL.md",
-      "computedHash": "1457059463af96bfc53d4fc2e5ca29bf58e722e8da0871e65dcf7a48f69ff026"
+      "computedHash": "45aef86b249c58df0d67520f6d57541d139d0675e61f71bc2a31eeaecc12eb8d"
     },
     "goal-analyzer": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "goal-analyzer/SKILL.md",
-      "computedHash": "cf0e5aa10dcda91b164599ba6b86b168e38373a215b7c871f89eb026c733d4c4"
+      "computedHash": ""
     },
     "image-enhancer": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "image-enhancer/SKILL.md",
-      "computedHash": "87cbb3965c8d3741b7b7975bf823d0add7258000d4e8041ddb041d172b08c48f"
+      "computedHash": ""
     },
     "impeccable": {
       "source": "pbakaus/impeccable",
+      "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
       "sourceType": "github",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
-      "computedHash": "dc7c49c1ad645d0ab8737e852419bba0a9db27cdceebad3630e88d5f772813be"
+      "computedHash": "f67882e6c8a0707b0451dcf5e39ad8c592e04099987d5fc0fdbfca7e31752ae4"
     },
     "invoice-organizer": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "invoice-organizer/SKILL.md",
-      "computedHash": "cc2af8e3726d243ca54e6a5bd6ffd0b4bff105b6e9d36a27a365de6a528c6a58"
+      "computedHash": ""
     },
     "keeping-skills-current": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "keeping-skills-current/SKILL.md",
-      "computedHash": "d79e8e75e688077e217306faced508640d3aa03aa1a4b026a527e7301350b5f2"
+      "computedHash": ""
     },
     "mcp-builder": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "mcp-builder/SKILL.md",
-      "computedHash": "1f14aefdb659e583623226395e82d5fd2ba38bab205692c08fa4c57369c712e9"
+      "computedHash": ""
     },
     "motion": {
       "source": "hairyf/skills",
+      "commit": "ffa1f904012f48f5bdf34ebb692daa09c778d47f",
       "sourceType": "github",
       "skillPath": "skills/motion/SKILL.md",
-      "computedHash": "835c244eaafb2ac65af8543cd0fa28a7c7b7c1acf00a8313a12ede8af4cb159f"
+      "computedHash": "52af953a7bd6049908e7e6e5aaca635d4994046d4fbff5f5b26d18c937ed8ffd"
     },
     "next-dev-loop": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "next-dev-loop/SKILL.md",
-      "computedHash": "aad97b32ba6efd31e92d063ec77120a694fe0d4a9401daf9af4c205cd5e21b07"
+      "computedHash": ""
     },
     "nextjs": {
       "source": "secondsky/claude-skills",
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
       "sourceType": "github",
       "skillPath": "plugins/nextjs/skills/nextjs/SKILL.md",
-      "computedHash": "e0db668b212ba2140565552bb5396a0f94e324f4685fc205c5d06152a8e3dc1e"
+      "computedHash": "5a1c4c83f69beba26ebc56dde7f52f52ef980d4a32bede1665ff486d1f05b201"
     },
     "playwright-cli": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "playwright-cli/SKILL.md",
-      "computedHash": "f602822b51bcb6d033749c60731b8f1e80f308222fcb2e4af551905a817c6e08"
+      "computedHash": ""
     },
     "react-email": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "react-email/SKILL.md",
-      "computedHash": "ff40e3355c318e5ef203eb1118cab574454ce65dae01bb268b05a2e244b8041b"
+      "computedHash": ""
     },
     "react-hook-form-zod": {
       "source": "secondsky/claude-skills",
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
       "sourceType": "github",
       "skillPath": "plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md",
-      "computedHash": "8c7757aca77e67d26c5c50568e467ef4138a508140528ad179e33a74c8553484"
+      "computedHash": "06212342770d7a06c12c7ec404bcb4d308c2c66c3b69a1fcb8668322918bdf04"
     },
     "receiving-code-review": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "receiving-code-review/SKILL.md",
-      "computedHash": "3f56080356c62e4f74a183d7371686babc661e41a952dc67a97c2c76fe8a9329"
+      "computedHash": ""
     },
     "requesting-code-review": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "requesting-code-review/SKILL.md",
-      "computedHash": "330da643132dea9102ca0c87c5ea9f5d5dbb4be12212f4179bfdb2b0c6c76a20"
+      "computedHash": ""
     },
     "resend": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "resend/SKILL.md",
-      "computedHash": "b246db7265df47250a7a55efb02778c2870d18e8030164a23e26a6324e4f4f8b"
+      "computedHash": ""
     },
     "route": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "route/SKILL.md",
-      "computedHash": "3b0d6db2cd9820ce34f4dcb817ce505d65d4a67cc7f4b8fb57a637ca36eeceb4"
+      "computedHash": ""
     },
     "savethetokens": {
       "source": "Redclawww/savethetokens",
       "sourceType": "github",
       "skillPath": "SKILL.md",
-      "computedHash": "51bf6487d5866d680dc13b7af162629a1777f67e389329af94c65c5f15ce7125"
+      "computedHash": ""
     },
     "sequential-thinking": {
       "source": "secondsky/claude-skills",
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
       "sourceType": "github",
       "skillPath": "plugins/sequential-thinking/skills/sequential-thinking/SKILL.md",
-      "computedHash": "ed565360c7c2fd6b9a4c706078f7b528e95c130808f633ac0e534fe606728af5"
+      "computedHash": "09502c772180105bf70aa36afcff9882c1bc8c1fb40e96bc84a91c687b4835c5"
     },
     "shannon": {
       "source": "unicodeveloper/shannon",
+      "commit": "6a97124bee816c7cc76c6e17bb2b0fe8c0eae032",
       "sourceType": "github",
       "skillPath": "SKILL.md",
-      "computedHash": "a6697411ece4379562384701158ffb53a75c9774e6bafc7daed069b80e8fa277"
+      "computedHash": "b9d117032a9ed25837e5e056263520a2515d428c5e72ee3a734ecdd7d48aea30"
     },
     "skill-scanner": {
       "source": "getsentry/skills",
+      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
       "sourceType": "github",
       "skillPath": "skills/skill-scanner/SKILL.md",
-      "computedHash": "b0fdcbb9cd0d11e0425815fa37bb5483b13e6dce5fe5f3aeb4529dc8f80708bd"
+      "computedHash": "1f84dfbf0dbde783c525e64d5e7d8a1639add6790f3da62bd4390f0137f66135"
     },
     "subagent-driven-development": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "subagent-driven-development/SKILL.md",
-      "computedHash": "ed1e8147797291bd9febf7371b46973f4126f2aa537c630b5df8a3228753b8ce"
+      "computedHash": ""
     },
     "supabase": {
       "source": "supabase/agent-skills",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "sourceType": "github",
       "skillPath": "skills/supabase/SKILL.md",
-      "computedHash": "697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6"
+      "computedHash": "2fbff32fd63b7d31585cacf0ed43e5bf8d05dd20d6c0c751d256cb967a00eec1"
     },
     "supabase-postgres-best-practices": {
       "source": "supabase/agent-skills",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "sourceType": "github",
       "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
-      "computedHash": "ad65e776f45e761bafc609d3f506c77c1032225aa65e0c4c02f241b8071e5855"
+      "computedHash": "3eb972c2d7c818e544e35cc33ea8d7147d4d78ae08142ef40037b0fbac7a2505"
     },
     "systematic-debugging": {
       "source": "secondsky/claude-skills",
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
       "sourceType": "github",
       "skillPath": "plugins/systematic-debugging/skills/systematic-debugging/SKILL.md",
-      "computedHash": "5b911a04c63216ff14b27b6515f6d16ef01ecd5d6a95019de51cea172c15abd0"
+      "computedHash": "29f08a7f4730c8dadf2cc7d1e9d2d13d71171014cf1a9933789c2a454907a271"
     },
     "tailwind-v4-shadcn": {
       "source": "secondsky/claude-skills",
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
       "sourceType": "github",
       "skillPath": "plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md",
-      "computedHash": "39d77c20c339537e45f907c2079986eecf86c8e1301b6979980d4dbd7c41daf0"
+      "computedHash": "c7432deb64737b2c3294c771fccff92bc0b7849247a6132581ade27ef4800445"
     },
     "test-driven-development": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "test-driven-development/SKILL.md",
-      "computedHash": "2f58d7b95dd290983c804ac4a231204b1314df697bb5ac88408af6487016a171"
+      "computedHash": ""
     },
     "theme-factory": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "theme-factory/SKILL.md",
-      "computedHash": "194ab827d2ca728f96ae7ace4d8945d7c49eb90a9890ae3e572f1e1255ba8796"
+      "computedHash": ""
     },
     "using-git-worktrees": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "using-git-worktrees/SKILL.md",
-      "computedHash": "212ad917e5543e84ea3adf4e3fab537675db976fdab05d4de432870e38b49e80"
+      "computedHash": ""
     },
     "using-superpowers": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "using-superpowers/SKILL.md",
-      "computedHash": "75fb918d6ddbdfea9abe9d67a8d9214b1c95d9da58078c078b04fc658526c1cf"
+      "computedHash": ""
     },
     "vercel-react-best-practices": {
       "source": "vercel-labs/agent-skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "sourceType": "github",
       "skillPath": "skills/react-best-practices/SKILL.md",
-      "computedHash": "71ed7794962fa6e803ee83030517b5b93a9f70fbfeb431ec4535c5480a8d8355"
+      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299"
     },
     "verification-before-completion": {
       "source": "secondsky/claude-skills",
       "sourceType": "github",
       "skillPath": "plugins/verification-before-completion/skills/verification-before-completion/SKILL.md",
-      "computedHash": "958566c514631f014426f791b1fd16e9d63429b43ffe1c7c13a763c71f6ec6e5"
+      "computedHash": ""
     },
     "web-design-guidelines": {
       "source": "vercel-labs/agent-skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "sourceType": "github",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "computedHash": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070"
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71"
     },
     "web-quality-accessibility": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "web-quality-accessibility/SKILL.md",
-      "computedHash": "8db831522c5cc792bfed16f3a34030428cfc600fc5fc68267cd36611d39fc05e"
+      "computedHash": ""
     },
     "web-quality-audit": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "web-quality-audit/SKILL.md",
-      "computedHash": "01ac2814344a195796d828538cf5e2c0fa6b3681355fcea4fb08ac2a71946c53"
+      "computedHash": ""
     },
     "web-quality-core-web-vitals": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "web-quality-core-web-vitals/SKILL.md",
-      "computedHash": "cff164a026ff1074f9d023c08c8428c33df606f300211950c81e0cb120956c63"
+      "computedHash": ""
     },
     "web-quality-performance": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "web-quality-performance/SKILL.md",
-      "computedHash": "005de5df39b5cce2c6204334d4b2ae1881a607b988ae91a1dbedaf5c3a794cb7"
+      "computedHash": ""
     },
     "web-quality-seo": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "web-quality-seo/SKILL.md",
-      "computedHash": "23ad043dd75730f15a707f1e4df7aea38823889431147829a35d2af652212966"
+      "computedHash": ""
     },
     "wordpress-router": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "wordpress-router/SKILL.md",
-      "computedHash": "2836cc0884e667df5c62a21046dc336547f78654e718016c21db90f2fc1aeb27"
+      "computedHash": ""
     },
     "wp-block-themes": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "wp-block-themes/SKILL.md",
-      "computedHash": "b9ff8eac4f0dc727ef9e34e28f08d6dcc2285df954697fd1eadedfc53848790d"
+      "computedHash": ""
     },
     "wp-performance": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "wp-performance/SKILL.md",
-      "computedHash": "f179e26703d992e803cb7138616fe84b7ce08135f08bcc0207b56e936d5d6524"
+      "computedHash": ""
     },
     "wp-wpcli-and-ops": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "wp-wpcli-and-ops/SKILL.md",
-      "computedHash": "960058ead204f8355caaa56f310e15e3efa190869f77b794033e03470d9f543e"
+      "computedHash": ""
     },
     "writing-plans": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "writing-plans/SKILL.md",
-      "computedHash": "6b53775e740e1eb06daba4d13cc4e636d37de66c4c9448c0e71cd257ecf5cbd7"
+      "computedHash": ""
     },
     "writing-skills": {
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github",
       "skillPath": "writing-skills/SKILL.md",
-      "computedHash": "cf2d0d2b9ad72ba24c3ee505175da6965ec3708b8b7b0b4739db8ea765c61642"
+      "computedHash": ""
     },
     "zod": {
       "source": "secondsky/claude-skills",
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
       "sourceType": "github",
       "skillPath": "plugins/zod/skills/zod/SKILL.md",
-      "computedHash": "0e8f91608537b12e947f03a52704247dc116cbb4c1864fda018dd7ca3710b8d4"
+      "computedHash": "960ea133a16ebc0294497b3b2009ad83b118d6f6bdf7429cce249f816614a382"
     }
   }
 }
