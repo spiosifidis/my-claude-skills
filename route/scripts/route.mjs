@@ -205,6 +205,11 @@ function execLaunch(flags, prompt) {
   if (flags["--effort"]) args.push("-c", `model_reasoning_effort=${flags["--effort"]}`);
   if (flags["--read-only"]) args.push("--sandbox", "read-only");
   else args.push("--sandbox", "workspace-write");
+  // A detached worker has nobody to answer an approval prompt. Codex 0.174
+  // changed exec's default to approval "on-request" (0.163 reported "never"),
+  // which makes it warn and reject escalations mid-run; pin it so behavior
+  // does not depend on the installed version or the machine's config.toml.
+  args.push("-c", 'approval_policy="never"');
   args.push(prompt);
 
   const logFd = fs.openSync(log, "a");
