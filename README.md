@@ -100,6 +100,13 @@ npx skills add spiosifidis/my-claude-skills -s '*'
 | clean-user-facing-text | Final polish for prose you own: strip invisible Unicode, measure stylometry, rewrite once while keeping facts, voice and required disclosures. Needs `python3` on the machine (stdlib only). From guillaumemeyer/watermarks-remover (MIT) |
 | invoice-organizer | Organize invoices/receipts for tax prep |
 
+### Local Business SEO (Google AI answers)
+| Skill | When to use |
+|---|---|
+| search | Check how Google's AI Overviews / AI Mode see a business: 12 parallel checks, ranked fixes, before-picture. Python 3.10+ (stdlib only). Best with a free SerpApi key; keys live in `~/.config/claude-skills/keys.env`, never in chat. Third-party pack, origin unknown, no license stated: keep private |
+| search-fixer | Draft the fixes `search` found and apply each only after a per-change yes; live-page and Business Profile edits need an owner approval code |
+| search-tracker | Re-read the same questions weeks later and show before/after |
+
 ### Health / Athlisis
 | Skill | When to use |
 |---|---|
