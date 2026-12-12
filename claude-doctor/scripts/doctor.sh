@@ -136,11 +136,24 @@ if [ -e "${SKILLS_DIR}/playwright-cli" ]; then
     warn "playwright-cli skill installed but the CLI is missing — run: npm install -g @playwright/cli@latest"
   fi
 fi
-if [ -e "${SKILLS_DIR}/clean-user-facing-text" ]; then
+if [ -e "${SKILLS_DIR}/clean-user-facing-text" ] || [ -e "${SKILLS_DIR}/search" ]; then
   if command -v python3 >/dev/null 2>&1; then
-    pass "python3 available (clean-user-facing-text scripts can run)"
+    pass "python3 available ($(python3 --version 2>&1); clean-user-facing-text and search scripts can run)"
   else
-    warn "clean-user-facing-text installed but python3 is missing — install Python 3 (macOS: xcode-select --install)"
+    warn "clean-user-facing-text / search installed but python3 is missing — install Python 3 (macOS: xcode-select --install)"
+  fi
+fi
+if [ -e "${SKILLS_DIR}/search" ]; then
+  # search-fixer and search-tracker import the search skill's scripts from the folder beside them.
+  for dep in search-fixer search-tracker; do
+    if [ -e "${SKILLS_DIR}/${dep}" ] && [ ! -d "${SKILLS_DIR}/${dep}/../search/scripts" ]; then
+      warn "${dep} cannot find the search skill's scripts — re-run bootstrap so all three install together"
+    fi
+  done
+  if [ -f "${HOME}/.config/claude-skills/keys.env" ]; then
+    pass "search key file present (keys are per computer and never synced)"
+  else
+    pass "search key file not made yet — /search sets it up on first run (keys are per computer)"
   fi
 fi
 if [ -e "${SKILLS_DIR}/skill-scanner" ]; then
