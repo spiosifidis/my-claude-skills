@@ -7,7 +7,8 @@ Reads search-work/checks/<check>.json, written by the twelve checking agents, an
     search-report.html   to read
     search-report.md     the same, as text
     findings.json        every fix, numbered, for the search-fixer skill
-    baseline.json        the before picture the search-tracker skill compares against (kept unless --rebaseline)
+    baseline.json        the before picture the search-tracker skill compares against (kept unless --rebaseline;
+                         parts it never had, like AI answers read for the first time, are filled in)
 Standard library only.
 """
 from __future__ import annotations
@@ -40,6 +41,8 @@ CHECKS = [
 STATUSES = ("good", "needs work", "missing", "could not check")
 FIX_TYPES = ("new_page", "faq_answer", "title", "description", "schema", "gbp_update", "review_request", "directory_fix", "site_setting", "other")
 IMPACT = {"high": 0, "medium": 1, "low": 2}
+# Tie-break within one impact level: quickest to do first, as the report promises.
+EFFORT = ("title", "description", "site_setting", "gbp_update", "schema", "review_request", "directory_fix", "faq_answer", "new_page", "other")
 
 
 def clean(text, limit=1200) -> str:
@@ -143,7 +146,7 @@ def main():
     for c in checks:
         for f in c["findings"]:
             ranked.append({**f, "check": c["check"], "check_title": c["title"]})
-    ranked.sort(key=lambda f: (IMPACT[f["impact"]], FIX_TYPES.index(f["fix_type"])))
+    ranked.sort(key=lambda f: (IMPACT[f["impact"]], EFFORT.index(f["fix_type"])))
     for n, f in enumerate(ranked, 1):
         f["id"] = f"F{n}"
     answers = snapshot._read(work / "answers.json")
@@ -151,12 +154,22 @@ def main():
     save_json(work / "findings.json", {"made": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "findings": ranked,
                                        "checks": [{k: c[k] for k in ("check", "title", "status", "summary")} for c in checks]})
     base = work / "baseline.json"
-    if args.rebaseline or not base.is_file():
-        snap = snapshot.build(work / "answers.json", work / "raw" / "places.json", work / "raw" / "profile.json", args.gsc_ai, "before")
+    snap = snapshot.build(work / "answers.json", work / "raw" / "places.json", work / "raw" / "profile.json", args.gsc_ai, "before")
+    kept = None if args.rebaseline else snapshot._read(base)
+    if kept is None:
         save_json(base, snap)
         print(f"Saved the before picture to {base}. The tracker compares against it.")
     else:
-        print(f"Kept the before picture already at {base}. Add --rebaseline only to start the comparison over.")
+        # Never overwrite a part of the before picture that exists, but fill in parts it never had,
+        # e.g. AI answers read for the first time after an earlier run without an answer reader.
+        added = [k for k, v in snap.items() if k not in ("label", "taken_at") and v and not kept.get(k)]
+        for k in added:
+            kept[k] = snap[k]
+        if added:
+            save_json(base, kept)
+            print(f"Added {', '.join(added)} to the before picture at {base}; the parts it already had are unchanged.")
+        else:
+            print(f"Kept the before picture already at {base}. Add --rebaseline only to start the comparison over.")
     missing = [c["title"] for c in checks if c.get("problem")]
     print(f"Report: {work / 'search-report.html'} and {work / 'search-report.md'}. {len(ranked)} fixes found across 12 checks.")
     for c in checks:
