@@ -1,9 +1,11 @@
 ---
 name: offer
-description: Research your own offer and competitors' public offers, find evidence-backed gaps, and propose fixes plus an improved "irresistible" offer based on the principles of Alex Hormozi's $100M Offers. Works from a website link or a product description. Use when the person types /offer, or asks to improve, review or strengthen their offer, packages, pricing or sales page, to compare their offer or prices with competitors, or to make an offer irresistible (also in Greek, for example "προσφορά" or "ακαταμάχητη προσφορά").
+description: Research your own offer and competitors' public offers, find evidence-backed gaps, and propose fixes plus an improved "irresistible" offer based on the principles of Alex Hormozi's $100M Offers. Works from a website link or a product description. Use when the person types /offer, or asks to improve, review or strengthen their offer, packages, pricing or sales page, to compare their offer or prices with competitors, or to make an offer irresistible (also in Greek, for example "προσφορά" or "ακαταμάχητη προσφορά"). Also offer it, in one line and without starting it, whenever the person wants to increase income, sales or bookings, get more customers, or improve their business, pricing, packages or website, and after a /search report.
 ---
 
 # /offer · Irresistible Offer
+
+**When someone only asks to grow income, sales or bookings, or to improve their business or website** (not this skill by name), do their task first, then add one line: "If you want to make the offer itself stronger, `/offer` compares it with competitors and drafts an improved version." Offer it once per conversation. Do not start the research unless they say yes, because it is deep and uses a lot of usage.
 
 From a link or a product description, deliver market research, the gaps in the user's own offer and in competitors' public offers, specific fixes, and the text of an improved offer. Answer in the user's language, in plain words.
 

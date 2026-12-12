@@ -162,6 +162,7 @@ In the chat, in plain words, in this order:
 3. What could not be seen. Never skip this.
 4. Where the report is. Offer to open it.
 5. Next: "Say which fixes you want and I will draft them with `/search-fixer`. Nothing changes until you say yes to each one. In two to four weeks, `/search-tracker` checks the same questions again and shows before and after."
+6. One more line, once: "Separately, `/offer` can compare what you sell with competitors' public offers and draft a stronger offer, if you want to improve income and not only visibility." Do not start it unless they say yes.
 
 ## Rules
 
