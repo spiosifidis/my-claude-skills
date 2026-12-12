@@ -8,3 +8,5 @@ node_modules/
 #   for d in */; do d="${d%/}"; [ -f "$d/SKILL.md" ] && ln -sfn "../../$d" ".claude/skills/$d"; done
 # playwright-cli writes its own session snapshots here when run from repo root
 .playwright-cli/
+__pycache__/
+*.pyc

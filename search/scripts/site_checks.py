@@ -93,16 +93,17 @@ def allowed(groups, agent, url) -> tuple:
 
 
 def fetch_text(url, limit=500_000) -> tuple:
+    """Read robots.txt through the crawler's guarded client: no private addresses, and every redirect hop re-checked."""
+    import crawl  # noqa: E402  (same folder; sys.path is set above)
     if urlsplit(url).scheme not in ("http", "https"):
         return 0, ""
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; SearchSkillCrawler/1.0; a site owner's own check)"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return resp.status, resp.read(limit).decode("utf-8", "replace")
-    except urllib.error.HTTPError as err:
-        return err.code, ""
-    except Exception:
-        return 0, ""
+    client = crawl.Client(crawl.MIN_DELAY, allow_loopback=crawl.start_allows_loopback(url))
+    resp, hops = client.get(url), 0
+    while 300 <= resp.status < 400 and resp.header("location") and hops < 4:
+        resp, hops = client.get(crawl.safe_join(resp.url, resp.header("location"))), hops + 1
+    if resp.status != 200:
+        return resp.status, ""
+    return 200, resp.body[:limit].decode("utf-8", "replace")
 
 
 def cmd_ai_access(args) -> int:
