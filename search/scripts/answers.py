@@ -270,7 +270,13 @@ def read_all(args, keys, questions, engines, provider) -> dict:
     if provider == "dataforseo":
         headers = dfs_auth(keys)
         where = {"language_code": args.hl, "device": args.device}
-        where.update({"location_name": ",".join(p.strip() for p in args.location.split(","))} if args.location else {"location_code": 2840})
+        if args.location:
+            where["location_name"] = ",".join(p.strip() for p in args.location.split(","))
+        elif (args.gl or "us").lower() == "us":
+            where["location_code"] = 2840  # United States
+        else:
+            die(f"DataForSEO needs a place for a business outside the US (--gl {args.gl}). Add --location, for example "
+                "\"Athens,Attica,Greece\" or just \"Greece\". Nothing was bought.", 2)
     else:
         key = keys.get("SERPAPI_KEY")
         if not key:
@@ -430,6 +436,9 @@ def cmd_run(args) -> int:
     if not questions:
         die("There are no questions to read.", 2)
     engines = engines_of(args.engines)
+    if args.provider == "dataforseo" and not args.location and (args.gl or "us").lower() != "us":
+        die(f"DataForSEO needs a place for a business outside the US (--gl {args.gl}). Add --location, for example "
+            "\"Athens,Attica,Greece\" or just \"Greece\". Nothing was bought.", 2)
     keys = read_keys()
     p = plan(questions, args.provider, engines)
     show_plan(p, args.provider, engines)
