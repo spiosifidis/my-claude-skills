@@ -31,36 +31,36 @@
       "sourceType": "github"
     },
     "caveman": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "",
       "skillPath": "skills/caveman/SKILL.md",
       "source": "juliusbrussee/caveman",
       "sourceType": "github"
     },
     "caveman-commit": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "computedHash": "2c1472fb59eedd3cfba0b6512dc470a00287343ade421db55c21a6fb52afbe86",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "",
       "skillPath": "skills/caveman-commit/SKILL.md",
       "source": "juliusbrussee/caveman",
       "sourceType": "github"
     },
     "caveman-compress": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "computedHash": "fe66a5fe14b80da85b027dcefccf5618aa5cf84ec2c21b7b1e454c489618c259",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "",
       "skillPath": "skills/caveman-compress/SKILL.md",
       "source": "juliusbrussee/caveman",
       "sourceType": "github"
     },
     "caveman-help": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "computedHash": "6a3e3d37fa03b4aa0622a6aec14446a243619c1539ad419e065dc8b1cd70aacd",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "",
       "skillPath": "skills/caveman-help/SKILL.md",
       "source": "juliusbrussee/caveman",
       "sourceType": "github"
     },
     "caveman-review": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "computedHash": "c55908f8ee0dca0e59690e939dfd4a877bd9361897ae5fced096274a77509154",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "",
       "skillPath": "skills/caveman-review/SKILL.md",
       "source": "juliusbrussee/caveman",
       "sourceType": "github"
@@ -78,15 +78,15 @@
       "sourceType": "github"
     },
     "clean-user-facing-text": {
-      "commit": "c88e396a49cc95633d8c88fc94552fbb31237653",
-      "computedHash": "743469092b97425b7540e407c818bb45c993a34ed0b5fa6e187d81afb2c51426",
+      "commit": "43f0c346102901656e83c06464a71931b5812687",
+      "computedHash": "",
       "skillPath": "skills/clean-user-facing-text/SKILL.md",
       "source": "guillaumemeyer/watermarks-remover",
       "sourceType": "github"
     },
     "deploy-to-vercel": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "66b99dfa063b1c405155e9bffd99c04ca3e312e81b168d540b757bb194b7400a",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/deploy-to-vercel/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
@@ -116,8 +116,8 @@
       "sourceType": "github"
     },
     "find-docs": {
-      "commit": "1a77754d9e40ecf82849bd55bd5917dc2116cf1c",
-      "computedHash": "80e435f2020187d04db0458a72f1c3cc0d5a16ab2d252bd06719a746136b89c1",
+      "commit": "bd79dd99ee929d0dacd0265d69255c8955529b11",
+      "computedHash": "",
       "skillPath": "skills/find-docs/SKILL.md",
       "source": "upstash/context7",
       "sourceType": "github"
@@ -154,8 +154,8 @@
       "sourceType": "github"
     },
     "impeccable": {
-      "commit": "2c8eadfe116fd49e53ac8bc7e0b90495758335e5",
-      "computedHash": "aa961604eb0ff06cbb77a93957b8cdf3d250a9effcd76ef034f8504ef668a340",
+      "commit": "6a5c946804d4429fbc04662917b5f1d1cd276be9",
+      "computedHash": "",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github"
@@ -192,8 +192,8 @@
       "sourceType": "github"
     },
     "nextjs": {
-      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
-      "computedHash": "5a1c4c83f69beba26ebc56dde7f52f52ef980d4a32bede1665ff486d1f05b201",
+      "commit": "6ca28ba015a1b6218416d7a1e00aa9f0d22abde2",
+      "computedHash": "",
       "skillPath": "plugins/nextjs/skills/nextjs/SKILL.md",
       "source": "secondsky/claude-skills",
       "sourceType": "github"
@@ -211,8 +211,8 @@
       "sourceType": "github"
     },
     "react-hook-form-zod": {
-      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
-      "computedHash": "06212342770d7a06c12c7ec404bcb4d308c2c66c3b69a1fcb8668322918bdf04",
+      "commit": "6ca28ba015a1b6218416d7a1e00aa9f0d22abde2",
+      "computedHash": "",
       "skillPath": "plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md",
       "source": "secondsky/claude-skills",
       "sourceType": "github"
@@ -248,8 +248,8 @@
       "sourceType": "github"
     },
     "sequential-thinking": {
-      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
-      "computedHash": "09502c772180105bf70aa36afcff9882c1bc8c1fb40e96bc84a91c687b4835c5",
+      "commit": "6ca28ba015a1b6218416d7a1e00aa9f0d22abde2",
+      "computedHash": "",
       "skillPath": "plugins/sequential-thinking/skills/sequential-thinking/SKILL.md",
       "source": "secondsky/claude-skills",
       "sourceType": "github"
@@ -262,8 +262,8 @@
       "sourceType": "github"
     },
     "skill-scanner": {
-      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
-      "computedHash": "1f84dfbf0dbde783c525e64d5e7d8a1639add6790f3da62bd4390f0137f66135",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "computedHash": "",
       "skillPath": "skills/skill-scanner/SKILL.md",
       "source": "getsentry/skills",
       "sourceType": "github"
@@ -289,15 +289,15 @@
       "sourceType": "github"
     },
     "systematic-debugging": {
-      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
-      "computedHash": "29f08a7f4730c8dadf2cc7d1e9d2d13d71171014cf1a9933789c2a454907a271",
+      "commit": "6ca28ba015a1b6218416d7a1e00aa9f0d22abde2",
+      "computedHash": "",
       "skillPath": "plugins/systematic-debugging/skills/systematic-debugging/SKILL.md",
       "source": "secondsky/claude-skills",
       "sourceType": "github"
     },
     "tailwind-v4-shadcn": {
-      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
-      "computedHash": "c7432deb64737b2c3294c771fccff92bc0b7849247a6132581ade27ef4800445",
+      "commit": "6ca28ba015a1b6218416d7a1e00aa9f0d22abde2",
+      "computedHash": "",
       "skillPath": "plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md",
       "source": "secondsky/claude-skills",
       "sourceType": "github"
@@ -327,43 +327,43 @@
       "sourceType": "github"
     },
     "vercel-cli-with-tokens": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "a294080c5464284c5ed06bde9e5bf0fb16981958600f4ae829eaab5d7f17d29a",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/vercel-cli-with-tokens/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     },
     "vercel-composition-patterns": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "f711ed8b16162eaa712abbcdbbae6c926f86c57e60127735fecc3ad0dd85b3fa",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/composition-patterns/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     },
     "vercel-optimize": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "f69b2d70e9928eb4ae0b0acdaabb2ba2f42ba694aa33df52b4ee41e8fb9ced60",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/vercel-optimize/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     },
     "vercel-react-best-practices": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/react-best-practices/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     },
     "vercel-react-native-skills": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "4c160f1f4e623b989cadb71f42a0813be574d172acf5e32a6411c87f3e28c05a",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/react-native-skills/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     },
     "vercel-react-view-transitions": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "d5bdffc1f132ae0d6d9260c260ae206d48cd83cb148e3e3b75fc1a3b94b249fa",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/react-view-transitions/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
@@ -375,8 +375,8 @@
       "sourceType": "github"
     },
     "web-design-guidelines": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
@@ -436,8 +436,8 @@
       "sourceType": "github"
     },
     "writing-guidelines": {
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "computedHash": "fe1390adbe2f7ba68d5fb85d3b14a1d55e71ce04cff5c175245c550d1c3a6f7e",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "",
       "skillPath": "skills/writing-guidelines/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github"
@@ -455,8 +455,8 @@
       "sourceType": "github"
     },
     "zod": {
-      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
-      "computedHash": "960ea133a16ebc0294497b3b2009ad83b118d6f6bdf7429cce249f816614a382",
+      "commit": "6ca28ba015a1b6218416d7a1e00aa9f0d22abde2",
+      "computedHash": "",
       "skillPath": "plugins/zod/skills/zod/SKILL.md",
       "source": "secondsky/claude-skills",
       "sourceType": "github"
