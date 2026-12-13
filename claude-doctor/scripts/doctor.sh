@@ -97,6 +97,11 @@ if grep -qF "${MARKER}" "${HOME}/.claude/CLAUDE.md" 2>/dev/null; then
 else
   fail "reminder missing from ~/.claude/CLAUDE.md — sessions will not reliably check skills; re-run bootstrap"
 fi
+if grep -qF "<!-- my-claude-skills:candid-feedback -->" "${HOME}/.claude/CLAUDE.md" 2>/dev/null; then
+  pass "candid-feedback instruction present in ~/.claude/CLAUDE.md"
+else
+  warn "candid-feedback instruction not in ~/.claude/CLAUDE.md — re-run bootstrap to add it (optional)"
+fi
 
 log ""
 log "[4/6] Auto-update health"

@@ -67,6 +67,24 @@ else
   echo "==> Skill-invocation reminder already present in ${CLAUDE_MD}"
 fi
 
+# Candid feedback: a short instruction so opinions and evaluations are checked
+# on the evidence instead of just agreed with. Deliberately scoped to opinion
+# and evaluation requests so routine coding and tool work stays direct and
+# fast. Separate marker, so machines that already have the skills reminder
+# pick it up on a re-run.
+FEEDBACK_MARKER="<!-- my-claude-skills:candid-feedback -->"
+if ! grep -qF "${FEEDBACK_MARKER}" "${CLAUDE_MD}" 2>/dev/null; then
+  mkdir -p "${HOME}/.claude"
+  {
+    echo ""
+    echo "${FEEDBACK_MARKER}"
+    echo "When I ask for an opinion or evaluation (not for routine coding or tool work, where you should just do the task), judge it on the evidence instead of assuming I am right. Say what supports my view and what contradicts it. If you find a mistake or weak argument, say exactly where it is and how to improve it. If I insist without adding new information, do not change your answer just to agree. Disagree when you have a specific reason and explain it; when you agree, say why. If important information is missing, ask. When you are unsure, say so clearly."
+  } >> "${CLAUDE_MD}"
+  echo "==> Added candid-feedback instruction to ${CLAUDE_MD}"
+else
+  echo "==> Candid-feedback instruction already present in ${CLAUDE_MD}"
+fi
+
 # Keep this machine in sync automatically. Two triggers share one updater
 # script with a 7-day timestamp guard:
 #   1. weekly cron (Mondays 09:00) for machines that are on at that time

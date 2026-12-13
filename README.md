@@ -7,7 +7,7 @@ Personal collection of Claude Code skills — backed up from all machines.
 Run the bootstrap on any new or existing machine — it installs all skills
 globally (`~/.claude/skills`, available in every project), updates ones already
 installed, adds a one-line reminder to `~/.claude/CLAUDE.md` so sessions check
-for applicable skills before responding, and sets up weekly auto-updates with
+for applicable skills before responding, adds a short "candid feedback" instruction (opinions and evaluations are judged on evidence, not just agreed with; routine coding stays direct), and sets up weekly auto-updates with
 catch-up: a Monday 09:00 cron for machines that are on, plus a shell-startup
 hook so a machine that was off catches up the next time a terminal opens (a
 7-day timestamp guard keeps it to at most one real update per week).
