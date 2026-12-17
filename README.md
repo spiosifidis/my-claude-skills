@@ -107,7 +107,7 @@ npx skills add spiosifidis/my-claude-skills -s '*'
 | search-fixer | Draft the fixes `search` found and apply each only after a per-change yes; live-page and Business Profile edits need an owner approval code |
 | search-tracker | Re-read the same questions weeks later and show before/after |
 | offer | Research competitors' public offers, compare yours, and draft fixes plus an improved offer (Hormozi $100M Offers principles). `/offer <your site or product>`. Deep research by default (10-20 competitors); ask for a "quick first estimate" to keep it short. Saves to `offer-work/`. Translated to English from a third-party Greek pack, origin unknown: keep private |
-| grow-business | Entry point for "what should I do to improve my website / grow my business?": suggests `/search` → one page per keyword (Search Console + in-text links) → ChatGPT Business Hub profile → `/offer` → measure; step-by-step guides included, and starts nothing costly without a yes |
+| grow-business | Entry point for "what should I do to improve my website / grow my business?": suggests, one step at a time: baseline of today's numbers → `/search` → one page per keyword (Search Console + in-text links) → genuine reviews → ChatGPT Business Hub profile → `/offer` → measure against the baseline; step-by-step guides included, and starts nothing costly without a yes |
 
 ### Health / Athlisis
 | Skill | When to use |
