@@ -1,0 +1,31 @@
+---
+name: grow-business
+description: Plan what to do to grow a business or improve its website, by combining three steps in order - /search (how Google's AI answers see the business), the ChatGPT Business Hub profile (how ChatGPT presents it), and /offer (whether what it sells persuades). Use when the person asks what to do to enhance, grow or improve their website or business, its visibility, sales, bookings or income, or how to get their business into ChatGPT or Google's AI answers.
+---
+
+# Grow Business
+
+The entry point when someone asks "what should I do to improve my website / grow my business?". It does not do the work itself: it picks the right next step, explains it in a few lines, and starts nothing costly without a yes. Answer in the user's language, in plain words.
+
+## 1. Get The Basics
+
+Ask only what you cannot see: the website, what they sell, where and to whom, and what they want most right now (more people finding them, or more of those people buying or booking). If they gave a site, read its home page first.
+
+## 2. Offer The Plan
+
+Show this order, with one line each, then ask where to start:
+
+1. **Be found by Google's AI and search:** `/search`. Reads Google's AI answers for real customer questions, checks the site, the Google Business Profile, reviews and listings, and drafts fixes (`/search-fixer`, `/search-tracker` later). Free with SerpApi's free plan; setup guided.
+2. **Be presented correctly in ChatGPT:** claim the business in the **ChatGPT Business Hub**. Walk them through `references/chatgpt-business-hub.md`. Free, but eligibility varies by country and business type, and identity verification is done by the owner.
+3. **Persuade the people who arrive:** `/offer`. Compares what they sell with competitors' public offers and drafts a stronger offer. Deep research, so it uses a lot of usage; offer the quick first estimate.
+4. **Measure:** Search Console (Google), Business Hub Insights (ChatGPT) and their own site's enquiries and bookings. Re-check with `/search-tracker` in two to four weeks.
+
+Change the order when the facts say so: if people already find them but do not buy or book, start with `/offer`; if the site cannot be read or the facts on it are wrong, fix that first, because every other step copies from it.
+
+## Rules
+
+- The same facts everywhere: name, address, phone, hours, services, prices and policies must match on the website, the Google Business Profile and the ChatGPT profile. Check this before submitting anything.
+- Never promise rankings, mentions, customers or sales. Google and ChatGPT decide independently what they show.
+- Never change the country or business details to get around an eligibility limit.
+- The owner does every verification and identity step themselves (codes, ID documents, Persona). Never ask for, read or enter a verification code, password or ID document. Claude can draft the profile description and check it against the site.
+- Start nothing that costs money or heavy usage without a yes.
