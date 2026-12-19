@@ -163,6 +163,74 @@ function companionJson(script, args, opts) {
 // Exec backend (bare codex CLI)
 // ---------------------------------------------------------------------------
 
+// ---------------------------------------------------------------------------
+// Model names
+// ---------------------------------------------------------------------------
+
+const MODEL_FAMILIES = "sol|astra|terra|luna";
+
+// Turn what people actually type ("astra 6.3", "6.3-astra", "Astra6.3") into
+// Codex's slug ("gpt-6.3-astra"). Anything else passes through unchanged.
+function normalizeModel(raw) {
+  const m = String(raw).trim();
+  const low = m.toLowerCase();
+  if (low === "spark") return "gpt-5.3-codex-spark";
+  let r = low.match(new RegExp(`^(${MODEL_FAMILIES})[\\s_-]*(\\d+(?:\\.\\d+)?)$`));
+  if (r) return `gpt-${r[2]}-${r[1]}`;
+  r = low.match(new RegExp(`^(?:gpt[\\s_-]*)?(\\d+(?:\\.\\d+)?)[\\s_-]*(${MODEL_FAMILIES})$`));
+  if (r) return `gpt-${r[1]}-${r[2]}`;
+  return m;
+}
+
+// The models this machine's Codex knows, from `codex debug models`.
+// null when that command is missing (older Codex) or fails: then we do not guess.
+function codexModelCatalog() {
+  const res = spawnSync("codex", ["debug", "models"], { encoding: "utf8", timeout: 20_000, stdio: ["ignore", "pipe", "pipe"], maxBuffer: 64 * 1024 * 1024 });
+  if (res.status !== 0 || !res.stdout) return null;
+  try {
+    const data = JSON.parse(res.stdout);
+    const models = Array.isArray(data) ? data : data.models;
+    if (!Array.isArray(models)) return null;
+    return models.filter((x) => x && x.slug).map((x) => ({ slug: x.slug, listed: x.visibility !== "hide" }));
+  } catch {
+    return null;
+  }
+}
+
+function codexVersion() {
+  const res = spawnSync("codex", ["--version"], { encoding: "utf8", timeout: 10_000, stdio: ["ignore", "pipe", "pipe"] });
+  return (res.stdout || "").trim().replace(/^codex-cli\s*/, "") || "unknown";
+}
+
+// Resolve --model to a slug this Codex knows, or stop with a clear reason
+// before launching anything. A bare family ("astra") picks the newest listed
+// version of it. ROUTE_SKIP_MODEL_CHECK=1 passes the name through unchecked.
+function resolveModel(raw) {
+  const wanted = normalizeModel(raw);
+  if (process.env.ROUTE_SKIP_MODEL_CHECK) return wanted;
+  const catalog = codexModelCatalog();
+  if (!catalog) return wanted;
+  if (catalog.some((x) => x.slug === wanted)) return wanted;
+  const fam = wanted.toLowerCase();
+  if (new RegExp(`^(${MODEL_FAMILIES})$`).test(fam)) {
+    const ver = (slug) => (slug.match(/^gpt-(\d+(?:\.\d+)?)-/) || [])[1];
+    const cands = catalog.filter((x) => x.listed && x.slug.endsWith(`-${fam}`) && ver(x.slug));
+    cands.sort((a, b) => parseFloat(ver(b.slug)) - parseFloat(ver(a.slug)));
+    if (cands.length) return cands[0].slug;
+  }
+  const listed = catalog.filter((x) => x.listed).map((x) => x.slug);
+  fail(
+    `this machine's Codex (${codexVersion()}) does not know the model "${wanted}"` +
+      (wanted !== String(raw).trim() ? ` (from "${String(raw).trim()}")` : "") +
+      `.\n  Models it knows: ${listed.join(", ")}` +
+      `\n  If the model is newer than this Codex, update Codex and restart its server:` +
+      `\n    Mac:   brew upgrade --cask codex     (or: npm install -g @openai/codex@latest)` +
+      `\n    then:  pkill -f "codex app-server"` +
+      `\n  To try the name anyway, set ROUTE_SKIP_MODEL_CHECK=1.`,
+    2,
+  );
+}
+
 function execJobPaths(jobId) {
   return {
     meta: path.join(EXEC_JOBS_DIR, `${jobId}.json`),
@@ -201,7 +269,7 @@ function execLaunch(flags, prompt) {
   const { meta, log } = execJobPaths(jobId);
 
   const args = ["exec"];
-  if (flags["--model"]) args.push("--model", flags["--model"] === "spark" ? "gpt-5.3-codex-spark" : flags["--model"]);
+  if (flags["--model"]) args.push("--model", flags["--model"]);
   if (flags["--effort"]) args.push("-c", `model_reasoning_effort=${flags["--effort"]}`);
   if (flags["--read-only"]) args.push("--sandbox", "read-only");
   else args.push("--sandbox", "workspace-write");
@@ -210,6 +278,15 @@ function execLaunch(flags, prompt) {
   // which makes it warn and reject escalations mid-run; pin it so behavior
   // does not depend on the installed version or the machine's config.toml.
   args.push("-c", 'approval_policy="never"');
+  // Newer Codex (seen on 0.179) refuses to run outside a git repository unless
+  // told to. Reading is safe anywhere, so read-only jobs skip the check; a job
+  // that writes is stopped here instead, because outside git there is no way
+  // to see or undo what it changed.
+  const inGit = spawnSync("git", ["rev-parse", "--is-inside-work-tree"], { encoding: "utf8", timeout: 10_000, stdio: ["ignore", "pipe", "ignore"] });
+  if ((inGit.stdout || "").trim() !== "true") {
+    if (flags["--read-only"]) args.push("--skip-git-repo-check");
+    else fail(`this folder (${process.cwd()}) is not inside a git repository, so a Codex job that writes could not be reviewed or undone.\n  cd into the project first, or add --read-only for a job that only reads.`, 2);
+  }
   args.push(prompt);
 
   const logFd = fs.openSync(log, "a");
@@ -290,12 +367,16 @@ function doLaunch(argv) {
   if (!prompt) fail("no prompt given — pass the task text or --prompt-file <path>");
 
   const backend = resolveBackend();
+  if (flags["--model"]) {
+    flags["--model"] = resolveModel(flags["--model"]);
+    process.stderr.write(`route: model ${flags["--model"]}\n`);
+  }
   if (backend.kind === "exec") return execLaunch(flags, prompt);
 
   const args = ["task", "--background"];
   if (!flags["--read-only"]) args.push("--write");
   if (flags["--resume"]) args.push("--resume-last");
-  if (flags["--model"]) args.push("--model", flags["--model"] === "spark" ? "gpt-5.3-codex-spark" : flags["--model"]);
+  if (flags["--model"]) args.push("--model", flags["--model"]);
   if (flags["--effort"]) args.push("--effort", flags["--effort"]);
   args.push(prompt);
 
