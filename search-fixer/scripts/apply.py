@@ -1344,6 +1344,13 @@ if __name__ == "__main__":
         sys.exit(1)
     except SystemExit:
         raise
+    except BrokenPipeError:
+        # The reader closed the pipe early (for example `| head`). Nothing failed: leave quietly.
+        try:
+            sys.stdout = open(os.devnull, "w")
+        except OSError:
+            pass
+        sys.exit(0)
     except Exception as exc:
         out(f"This step failed: {type(exc).__name__}: {exc}. Check your site with the paste-ready text as the safe route, or tell Claude what you were doing.")
         sys.exit(1)

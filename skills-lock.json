@@ -147,6 +147,12 @@
       "source": "spiosifidis/my-claude-skills",
       "sourceType": "github"
     },
+    "grow-business": {
+      "computedHash": "",
+      "skillPath": "grow-business/SKILL.md",
+      "source": "spiosifidis/my-claude-skills",
+      "sourceType": "github"
+    },
     "image-enhancer": {
       "computedHash": "",
       "skillPath": "image-enhancer/SKILL.md",
@@ -198,6 +204,12 @@
       "source": "secondsky/claude-skills",
       "sourceType": "github"
     },
+    "offer": {
+      "computedHash": "",
+      "skillPath": "offer/SKILL.md",
+      "source": "spiosifidis/my-claude-skills",
+      "sourceType": "github"
+    },
     "playwright-cli": {
       "computedHash": "",
       "skillPath": "playwright-cli/SKILL.md",
@@ -245,6 +257,24 @@
       "computedHash": "",
       "skillPath": "SKILL.md",
       "source": "Redclawww/savethetokens",
+      "sourceType": "github"
+    },
+    "search": {
+      "computedHash": "",
+      "skillPath": "search/SKILL.md",
+      "source": "spiosifidis/my-claude-skills",
+      "sourceType": "github"
+    },
+    "search-fixer": {
+      "computedHash": "",
+      "skillPath": "search-fixer/SKILL.md",
+      "source": "spiosifidis/my-claude-skills",
+      "sourceType": "github"
+    },
+    "search-tracker": {
+      "computedHash": "",
+      "skillPath": "search-tracker/SKILL.md",
+      "source": "spiosifidis/my-claude-skills",
       "sourceType": "github"
     },
     "sequential-thinking": {

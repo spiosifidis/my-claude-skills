@@ -125,3 +125,51 @@ npx skills add spiosifidis/my-claude-skills -s '*'
 | Skill | When to use |
 |---|---|
 | route | Delegate a substantial task to Codex (ChatGPT) as a background worker |
+
+### Everything Else Installed
+
+The remaining skills, listed so nothing is hidden. Each line is the start of the skill's own description; Claude picks them up by itself when a task matches.
+
+| Skill | What it is for |
+|---|---|
+| athlisis-diet-plans | Use when creating or editing a client's diet plan in the Athlisis dietitian app — building meal options from a questionnaire, computing food quantities against calorie... |
+| brainstorming | You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. |
+| canvas-design | Create beautiful visual art in .png and .pdf documents using design philosophy. |
+| changelog-generator | Create user-facing changelogs from git commits — analyzes commit history, categorizes changes, and rewrites technical commits into clear, customer-friendly release notes. |
+| deploy-to-vercel | Deploy applications and websites to Vercel. |
+| dispatching-parallel-agents | Run independent tasks concurrently by dispatching one subagent per task. |
+| email-best-practices | Use when building email features, emails going to spam, high bounce rates, setting up SPF/DKIM/DMARC authentication, implementing email capture, ensuring compliance (C... |
+| executing-plans | Execute a written implementation plan batch-by-batch with review checkpoints between batches. |
+| file-organizer | Organize files and folders — understand context, find duplicates, suggest better structures, and automate cleanup. |
+| finishing-a-development-branch | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured... |
+| image-enhancer | Improve image quality — upscale resolution and enhance sharpness and clarity, especially for screenshots. |
+| keeping-skills-current | Use when a session reveals that an existing skill is wrong, outdated, incomplete, or slower than what actually worked — or when the user corrects behavior that a skill... |
+| mcp-builder | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. |
+| next-dev-loop | Verify Next.js runtime behavior after editing app code. |
+| react-email | Use when building HTML email templates with React components, adding a visual email editor to an application using the React Email visual editor, rendering emails to H... |
+| receiving-code-review | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor a... |
+| requesting-code-review | Dispatch an independent code-reviewer subagent to verify completed work meets requirements and catch issues the author is blind to. |
+| resend | Use when working with the Resend email API — sending transactional emails (single or batch), receiving inbound emails via webhooks, managing email templates, tracking... |
+| shannon | Autonomous AI pentester for web apps and APIs. |
+| subagent-driven-development | Execute an implementation plan by dispatching a fresh subagent per task, with spec-compliance and code-quality review after each task. |
+| test-driven-development | Red-green-refactor discipline — write the failing test before any implementation code. |
+| theme-factory | Apply a visual theme (colors + fonts) to any artifact — slides, docs, reports, HTML landing pages. |
+| using-git-worktrees | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native t... |
+| using-superpowers | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions |
+| vercel-cli-with-tokens | Deploy and manage projects on Vercel using token-based authentication. |
+| vercel-composition-patterns | React composition patterns that scale. |
+| vercel-optimize | Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. |
+| vercel-react-native-skills | React Native and Expo best practices for building performant mobile apps. |
+| vercel-react-view-transitions | Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition... |
+| web-quality-accessibility | Audit and improve web accessibility following WCAG 2.2 guidelines. |
+| web-quality-audit | Comprehensive web quality audit covering performance, accessibility, SEO, and best practices. |
+| web-quality-core-web-vitals | Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. |
+| web-quality-performance | Optimize web performance for faster loading and better user experience. |
+| web-quality-seo | Optimize for search engine visibility and ranking. |
+| wordpress-router | Use when the user asks about WordPress codebases (plugins, themes, block themes, Gutenberg blocks, WP core checkouts) and you need to quickly classify the repo and rou... |
+| wp-block-themes | Use when developing WordPress block themes: theme.json (global settings/styles), templates and template parts, patterns, style variations, and Site Editor troubleshoot... |
+| wp-performance | Use when investigating or improving WordPress performance (backend-only agent): profiling and measurement (WP-CLI profile/doctor, Server-Timing, Query Monitor via REST... |
+| wp-wpcli-and-ops | Use when working with WP-CLI (wp) for WordPress operations: safe search-replace, db export/import, plugin/theme/user/content management, cron, cache flushing, multisit... |
+| writing-guidelines | Review docs/prose for Writing Guidelines compliance. |
+| writing-plans | Turn a spec or requirements into a detailed step-by-step implementation plan before touching code. |
+| writing-skills | Create new Claude Code skills or edit existing ones following proven structure and writing patterns, then verify they work before deployment. |
