@@ -46,6 +46,13 @@ def run_main(main) -> None:
         die("Stopped.")
     except SystemExit:
         raise
+    except BrokenPipeError:
+        # The reader closed the pipe early (for example `| head`). Nothing failed: leave quietly.
+        try:
+            sys.stdout = open(os.devnull, "w")
+        except OSError:
+            pass
+        sys.exit(0)
     except Exception as exc:  # the promise is: never a stack trace
         die(f"This step failed: {type(exc).__name__}: {exc}. Nothing was changed. Try it once more; if it fails "
             "again, tell Claude what you were doing and it can look into this step by hand.")
